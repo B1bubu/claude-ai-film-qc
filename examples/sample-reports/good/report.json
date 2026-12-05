@@ -1,0 +1,159 @@
+{
+  "file": "examples/demo/good.mp4",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 640,
+        "height": 360,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 1,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "6.000000",
+      "size": "612032",
+      "bit_rate": "816042"
+    }
+  },
+  "checks": {
+    "frame_scan": {
+      "check": "frame_scan",
+      "file": "examples/demo/good.mp4",
+      "fps": 24.0,
+      "duration": 6.0,
+      "frames": 144,
+      "diff_threshold": 2.0,
+      "min_frozen_seconds": 0.5,
+      "frozen_runs": [],
+      "duplicate_runs": [],
+      "verdict": "PASS"
+    },
+    "audio_packet_check": {
+      "check": "audio_packet_check",
+      "file": "examples/demo/good.mp4",
+      "duration": 6.0,
+      "bin_size": 0.5,
+      "packets": 260,
+      "num_bins": 12,
+      "missing_bins": [],
+      "verdict": "PASS"
+    },
+    "audio_rms_check": {
+      "check": "audio_rms_check",
+      "file": "examples/demo/good.mp4",
+      "sample_rate": 48000,
+      "window_seconds": 0.5,
+      "rms_threshold": 0.02,
+      "decoded_seconds": 6.014,
+      "overall_midband_ratio": 0.9997,
+      "windows": [
+        {
+          "window": 0,
+          "start_time": 0.0,
+          "end_time": 0.5,
+          "rms": 0.04406,
+          "midband_ratio": 0.9999
+        },
+        {
+          "window": 1,
+          "start_time": 0.5,
+          "end_time": 1.0,
+          "rms": 0.04422,
+          "midband_ratio": 1.0
+        },
+        {
+          "window": 2,
+          "start_time": 1.0,
+          "end_time": 1.5,
+          "rms": 0.04415,
+          "midband_ratio": 1.0
+        },
+        {
+          "window": 3,
+          "start_time": 1.5,
+          "end_time": 2.0,
+          "rms": 0.04417,
+          "midband_ratio": 1.0
+        },
+        {
+          "window": 4,
+          "start_time": 2.0,
+          "end_time": 2.5,
+          "rms": 0.04417,
+          "midband_ratio": 1.0
+        },
+        {
+          "window": 5,
+          "start_time": 2.5,
+          "end_time": 3.0,
+          "rms": 0.04411,
+          "midband_ratio": 1.0
+        },
+        {
+          "window": 6,
+          "start_time": 3.0,
+          "end_time": 3.5,
+          "rms": 0.04413,
+          "midband_ratio": 1.0
+        },
+        {
+          "window": 7,
+          "start_time": 3.5,
+          "end_time": 4.0,
+          "rms": 0.04411,
+          "midband_ratio": 1.0
+        },
+        {
+          "window": 8,
+          "start_time": 4.0,
+          "end_time": 4.5,
+          "rms": 0.04423,
+          "midband_ratio": 1.0
+        },
+        {
+          "window": 9,
+          "start_time": 4.5,
+          "end_time": 5.0,
+          "rms": 0.04409,
+          "midband_ratio": 1.0
+        },
+        {
+          "window": 10,
+          "start_time": 5.0,
+          "end_time": 5.5,
+          "rms": 0.04409,
+          "midband_ratio": 1.0
+        },
+        {
+          "window": 11,
+          "start_time": 5.5,
+          "end_time": 6.0,
+          "rms": 0.04417,
+          "midband_ratio": 1.0
+        }
+      ],
+      "flagged_windows": [],
+      "verdict": "PASS"
+    },
+    "scene_cut_check": {
+      "check": "scene_cut_check",
+      "file": "examples/demo/good.mp4",
+      "scene_threshold": 0.3,
+      "cuts": [],
+      "cut_count": 0,
+      "verdict": "PASS",
+      "note": "no expected cut list given; detection only"
+    }
+  },
+  "overall_verdict": "PASS"
+}
